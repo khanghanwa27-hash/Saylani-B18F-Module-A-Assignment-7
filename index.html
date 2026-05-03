@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Delivery App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===============[ NAVBAR ]============= -->
+    <nav class="navbar">
+
+        <!-- Logo -->
+
+        <div class="logo">
+            <img src="./images/logo.png" alt="Logo">
+            <div>
+                <h3>Food</h3>
+                <span>Delicious Food, Fast Delivery</span></div>
+        </div>
+
+
+        <div class="heading-1">
+            <h2>FOOD ORDERING SYSTEM</h2>
+        </div>
+
+    </nav>
+
+
+    <!--================[ Card Section ]==============-->
+
+
+    <section class="menu">
+        <!-- Heading -->
+        <div class="heading-2">
+            <h2>Our Menu</h2>
+        </div>
+
+
+        <!-- Products item -->
+        <div class="products" id="products">
+            <!-- 1 card -->
+            <div>
+                <img src="./images/burger.jpg" alt="Burger">
+                <h2>Classic Burger</h2>
+                <p>Juicy beef burger with cheese and fresh veggies</p>
+                <p>$30</p>
+                <button onclick="AddtoCart('Burger', 'discription', 40, './images/burger.jpg')">Add to Cart</button>
+            </div>
+
+            <!-- 2 card -->
+            <div>
+                <img src="./images/pizza.png" alt="Pizza">
+                <h2>Cheesy Delight Pizza</h2>
+                <p> Cheesy pizza with fresh veggies and crispy crust</p>
+                <p>$90</p>
+                <button onclick="AddtoCart('Pizza', 'discription', 90, './images/pizza.png')">Add to Cart</button>
+            </div>
+            <!-- 3 card -->
+            <div>
+                <img src="./images/karachi-biryani.jpg" alt="briyani">
+                <h2>Karachi Briyani</h2>
+                <p>Spicy and flavorful rice cooked with tender chicken, aromatic spices, and traditional Karachi style masala.</p>
+                <p>$80</p>
+
+                <button onclick="AddtoCart('Fries','discription', 80, './images/karachi-biryani.jpg')">Add to Cart</button>
+            </div>
+
+
+
+        </div>
+
+        <div>
+            <ul id="cart"></ul>
+
+
+            <h3 id="total">Total: $0</h3>
+
+        </div>
+    </section>
+    <!-- ===============[Footer]================ -->
+   <footer class="footer">
+
+    <h2>Checkout</h2>
+
+    <div class="checkout">
+
+        <input type="text" id="name" placeholder="Your Name">
+
+        <input type="text" id="address" placeholder="Delivery Address">
+
+        <input type="text" id="phone" placeholder="Contact Number">
+
+        <button onclick="placeOrder()">Confirm Order</button>
+
+    </div>
+
+    <p id="message"></p>
+
+</footer>
+
+
+
+
+
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
